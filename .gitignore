@@ -1,0 +1,9 @@
+*.ppm
+
+**/quartus
+work-obj08.cf
+*compile_log
+
+**/sim
+**/build
+
