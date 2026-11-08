@@ -1,0 +1,1 @@
+{"checks": [], "files": {"COMPLETE": ["tb/alu_tb.vhd"], "CONSTANT": ["src/alu_pkg.vhd", "src/alu.vhd"], "DONT CARE": ["Makefile"]}, "points": 1}

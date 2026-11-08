@@ -1,0 +1,1 @@
+{"checks": [], "files": {"COMPLETE": ["src/bin2bcd.vhd", "tb/bin2bcd_tb.vhd"], "CONSTANT": ["src/bin2bcd_pkg.vhd"], "DONT CARE": ["Makefile"]}, "points": 2}
