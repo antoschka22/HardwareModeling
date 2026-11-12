@@ -1,0 +1,1 @@
+{"checks": [], "files": {"COMPLETE": ["src/hamming_enc.vhd", "src/hamming_dec.vhd", "tb/hamming_tb.vhd"], "CONSTANT": ["src/hamming_pkg.vhd"], "DONT CARE": ["Makefile"]}, "points": 1}
