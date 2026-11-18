@@ -1,0 +1,1 @@
+{"checks": [], "files": {"COMPLETE": ["src/comp8.vhd", "tb/sn7485_tb.vhd", "tb/comp8_tb.vhd"], "CONSTANT": ["src/sn7485_pkg.vhd", "src/sn7485.vhd", "conf/ref_obfuscated_sn7485.vhd", "conf/arch_sn7485.vhd"], "DONT CARE": ["src/sn7485_arch.vhd", "src/sn7485_obfuscated.vhd", "Makefile"]}, "points": 2}

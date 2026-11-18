@@ -1,0 +1,1 @@
+{"checks": [], "files": {"COMPLETE": ["src/ouchi.vhd", "src/concentric.vhd"], "DONT CARE": ["Makefile"]}, "points": 1}
