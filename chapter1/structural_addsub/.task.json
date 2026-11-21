@@ -1,0 +1,1 @@
+{"checks": [], "files": {"COMPLETE": ["src/and_gate.vhd", "src/or_gate.vhd", "src/xor_gate.vhd", "src/halfadder.vhd", "src/fulladder.vhd", "src/addsub4.vhd", "tb/addsub4_tb.vhd"], "CONSTANT": ["src/addsub4_pkg.vhd"], "DONT CARE": ["Makefile"]}, "points": 2}
