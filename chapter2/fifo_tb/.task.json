@@ -1,0 +1,1 @@
+{"checks": [], "files": {"COMPLETE": ["tb/fifo_tb.vhd"], "CONSTANT": ["src/fifo_pkg.vhd", "src/fifo.vhd"], "DONT CARE": ["Makefile"]}, "points": 2}

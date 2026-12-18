@@ -1,0 +1,1 @@
+{"checks": [], "files": {"CONSTANT": ["src/demo.vhd", "top_arch.vhd", "de2-115_pinout.qsf"], "CREATE": ["demo.png", "quartus/dbg_top.qsf", "quartus/dbg_top.qpf", "quartus/dbg_top.sdc"], "DONT CARE": ["Makefile"]}, "points": 1}
