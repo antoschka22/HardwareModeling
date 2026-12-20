@@ -1,0 +1,1 @@
+{"checks": [], "files": {"COMPLETE": ["src/simple_dp_ram.vhd", "tb/simple_dp_ram_tb.vhd", "top_arch.vhd"], "CONSTANT": ["quartus/dbg_top.sdc", "quartus/dbg_top.qpf", "quartus/dbg_top.srf", "tb/debugdata_in.txt"], "CREATE": ["screenshot_1.png", "screenshot_2.png"], "DONT CARE": ["quartus/dbg_top.qsf", "Makefile"]}, "points": 2}
