@@ -1,0 +1,1 @@
+{"checks": [], "files": {"COMPLETE": ["src/stopwatch.vhd", "tb/stopwatch_tb.vhd", "top_arch.vhd"], "CONSTANT": ["quartus/dbg_top.sdc", "quartus/dbg_top.qpf", "quartus/dbg_top.srf", "conf/arch_stopwatch.vhd"], "DONT CARE": ["quartus/dbg_top.qsf", "Makefile"]}, "points": 2}
